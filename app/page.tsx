@@ -38,10 +38,10 @@ export default function HomePage() {
           <div className="services-intro">
             <h2>Your Needs, Our Services</h2>
             <p>
-              From custom plastic molding to precision metal fabrication, we deliver end-to-end
-              manufacturing solutions tailored to your exact specifications. Whether you need
-              heavy-duty industrial components or complex high-volume parts, our advanced
-              facilities are equipped to scale with your business.
+              Seljan has been family owned in Lake Mills since 1967. We still make parts the
+              way a family business should: listen first, stay close to the work, and stand
+              behind what leaves the plant. Whether it&apos;s plastics, metals, or a bit of
+              both, we take the time to get it right.
             </p>
             <Link className="btn btn-primary" href="/contact">
               Get a Quote

@@ -18,7 +18,7 @@ export const site = {
     state: "WI",
     postalCode: "53551",
     country: "US",
-    phone: "920-648-2406",
+    phone: "920-648-3402",
     email: "sales@seljan.com",
     hours: "Office hours Mon–Fri 7:30–4:00 · Plant 24/6",
     weekdayHours: "7:30 am – 4:00 pm",

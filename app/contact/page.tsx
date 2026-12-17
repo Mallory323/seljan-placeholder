@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 export const metadata = pageMetadata({
   title: "Contact",
   description:
-    "Contact Seljan Company Inc. in Lake Mills, WI — sales@seljan.com · 920-648-2406 · 100 S CP Avenue.",
+    "Contact Seljan Company Inc. in Lake Mills, WI — sales@seljan.com · 920-648-3402 · 100 S CP Avenue.",
   path: "/contact"
 });
 

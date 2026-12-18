@@ -27,8 +27,8 @@ export default function HomePage() {
         <div className="wrap">
           <h1>Manufacturing since 1967</h1>
           <p>
-            Rotational molding, injection molding, tool &amp; die, metal stamping,
-            laser cutting, roll forming, powder coating, TIG &amp; MIG welding
+            Rotational Molding, Injection Molding, Tool &amp; Die, Metal Stamping,
+            Laser Cutting, Roll Forming, Powder Coating, TIG &amp; MIG Welding
           </p>
         </div>
       </section>

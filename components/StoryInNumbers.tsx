@@ -27,7 +27,7 @@ const stats = [
     suffix: "+",
     grouping: true,
     label: "Plastic & Metal Parts",
-    copy: "Seljan has produced over 1,000 different plastic parts and 400 different metal parts — more than 3,000 in all."
+    copy: "Seljan has produced more than 3,000 different plastic and metal parts, from small components to large pieces."
   },
   {
     target: 502,

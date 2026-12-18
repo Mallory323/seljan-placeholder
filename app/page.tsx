@@ -20,7 +20,7 @@ export default function HomePage() {
           sizes="100vw"
           priority
         />
-        <p className="welcome-strip">Welcome to Seljan Company</p>
+        <div className="welcome-strip" aria-hidden="true" />
       </section>
 
       <section className="welcome-band">

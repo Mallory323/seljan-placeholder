@@ -1051,7 +1051,8 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.6rem); }
   margin: 0 auto;
   color: var(--gray);
   font-size: clamp(0.95rem, 1.4vw, 1.15rem);
-  white-space: nowrap;
+  max-width: 52rem;
+  text-wrap: balance;
 }
 
 .services-band {

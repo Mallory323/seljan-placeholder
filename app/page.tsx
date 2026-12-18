@@ -27,8 +27,8 @@ export default function HomePage() {
         <div className="wrap">
           <h1>Manufacturing since 1967</h1>
           <p>
-            {site.name} is a family owned manufacturing plant based in Lake Mills,
-            Wisconsin.
+            Rotational molding, injection molding, tool &amp; die, metal stamping,
+            laser cutting, roll forming, powder coating, TIG &amp; MIG welding
           </p>
         </div>
       </section>

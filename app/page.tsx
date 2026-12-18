@@ -20,7 +20,6 @@ export default function HomePage() {
           sizes="100vw"
           priority
         />
-        <div className="welcome-strip" aria-hidden="true" />
       </section>
 
       <section className="welcome-band">

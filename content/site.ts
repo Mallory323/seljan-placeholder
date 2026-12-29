@@ -47,8 +47,7 @@ export const nav: NavLink[] = [
   { href: "/", label: "Home" },
   { href: "/products", label: "Our Brands" },
   { href: "/about", label: "About" },
-  { href: "/employment", label: "Employment" },
-  { href: "/contact", label: "Get a Quote", cta: true }
+  { href: "/employment", label: "Employment" }
 ];
 
 export const footerNav = [

@@ -1163,9 +1163,22 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.6rem); }
   font-size: 1.05rem;
 }
 
-.numbers-grid p:last-child {
+.numbers-copy {
   color: #4a4a4a;
   font-size: 0.95rem;
+}
+
+.numbers-photo {
+  margin-top: 1rem;
+  overflow: hidden;
+  border-radius: 0.35rem;
+}
+
+.numbers-photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 828 / 430;
+  object-fit: cover;
 }
 
 .clients-band {
@@ -3088,6 +3101,10 @@ h3 { font-size: clamp(1.2rem, 2vw, 1.6rem); }
   .numbers-copy {
     font-size: 0.75rem;
     line-height: 1.35;
+  }
+
+  .numbers-photo {
+    margin-top: 0.7rem;
   }
 
   .brands-band {

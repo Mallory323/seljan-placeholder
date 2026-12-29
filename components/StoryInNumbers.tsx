@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 import { yearsInBusiness } from "@/content/site";
@@ -35,7 +36,13 @@ const stats = [
     suffix: "k",
     grouping: false,
     label: "Sq. Ft. Industrial Space",
-    copy: "Our facility is capable of handling large projects. We continue to upgrade our machines and expand to produce more."
+    copy: "Our facility is capable of handling large projects. We continue to upgrade our machines and expand to produce more.",
+    image: {
+      src: "/images/story/facility-aerial.webp",
+      alt: "Aerial view of the Seljan Company plant in Lake Mills",
+      width: 828,
+      height: 430
+    }
   }
 ] as const;
 
@@ -92,13 +99,14 @@ export function StoryInNumbers() {
   }, []);
 
   return (
-    <section ref={section} className="band-light numbers-band">
+    <section ref={section} id="numbers" className="band-light numbers-band">
       <div className="wrap">
         <h2>Our Story in Numbers</h2>
         <div className="numbers-grid">
           {stats.map((stat) => {
             const display = formatCount(stat.target * progress, stat.decimals, stat.grouping, stat.suffix);
             const final = formatCount(stat.target, stat.decimals, stat.grouping, stat.suffix);
+            const image = "image" in stat ? stat.image : undefined;
             return (
               <article key={stat.label}>
                 <p className="numbers-value" aria-label={final}>
@@ -106,6 +114,17 @@ export function StoryInNumbers() {
                 </p>
                 <h3>{stat.label}</h3>
                 <p className="numbers-copy">{stat.copy}</p>
+                {image ? (
+                  <div className="numbers-photo">
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={image.width}
+                      height={image.height}
+                      sizes="(max-width: 700px) calc(50vw - 1.5rem), (max-width: 1100px) 22vw, 16rem"
+                    />
+                  </div>
+                ) : null}
               </article>
             );
           })}
